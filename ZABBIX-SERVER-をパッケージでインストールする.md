@@ -108,13 +108,11 @@ ZABBIX SERVER を起動します。
 
     date.timezone = Asia/Tokyo
 
-php.ini を変更した時は必ず httpd を 再起動しなければなりません。[retry] をクリックすると、Fail だった項目が再テストされます。
+php.ini を変更した時は必ず httpd を 再起動しなければなりません。
 
     # service httpd restart
 
-※この他に Fail があれば画面上のメッセージに従って設定を変更します。
-
-Fail が無ければ [next >>] をクリックします。
+[retry] をクリックすると、前回 Fail だった項目が再テストされます。Fail が無ければ [next >>] をクリックします。この他に Fail があれば画面上のメッセージに従って設定を変更します。
 
 ####3. Configure DB connection
 
