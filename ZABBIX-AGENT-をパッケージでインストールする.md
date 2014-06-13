@@ -1,11 +1,13 @@
 ##■はじめに
 
-zabbix_agentd をインストールする手順です。
-
-##■環境
+###環境
 
 - CentOS 6.5  
 - ZABBIX AGENT 2.2.2
+
+zabbix_agentd をインストールする手順です。
+
+##■手順
 
 ###ZABBIX 公式からリポジトリをインストールします。
 
