@@ -1,0 +1,3 @@
+###dynamic なグラフを探す方法
+
+mysql で繋いで `select * from zabbix.screens_items where screenid = 22 order by y` ！ zabbix.screens_items の dynamic という列がまさにこれを示している。
