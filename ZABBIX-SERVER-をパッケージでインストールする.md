@@ -25,7 +25,9 @@
 
 ポートを解放します。下記のコマンドで現状の設定を確認します。
 
-    # ~~iptables --list -nvx --line-numbers~~
+```
+~~iptables --list -nvx --line-numbers~~
+```
     
 挿入位置を明示してルールを追加します。必ず(INPUT チェイン内の) REJECT よりも上位に挿入してください。
 
