@@ -25,7 +25,7 @@
 
 ポートを解放します。下記のコマンドで現状の設定を確認します。
 
-(2014-08-24 訂正。service ~ status の方が better。)     
+(2014-08-24 訂正。service ~ status の方が better。理由: iptables が有効になっていない状態(=stopped)で iptables コマンドを打つと、iptables の状態が変化してしまうため。どういうことなのか理解していないため、説明できない... おいおい追記...)     
 
 ~~# iptables --list -nvx --line-numbers~~       
 
