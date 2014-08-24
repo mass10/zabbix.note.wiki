@@ -27,11 +27,7 @@
 
 (2014-08-24 訂正。service ~ status の方が better。)     
 
-~~
-```
-# iptables --list -nvx --line-numbers
-```
-~~   
+~~# iptables --list -nvx --line-numbers~~       
 
 ```
 # service iptables status
