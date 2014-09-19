@@ -33,16 +33,19 @@ zabbix_agentd をインストールする手順です。
 ###ポートを解放します。
 
 netfilter で INPUT 10050 を解放。最初に位置を確認します。
-
-    # iptables --ilst -nvx --line-numbers
+```
+# service iptables status
+```
 
 位置を明示して新しいルールを挿入します。必ず、INPUT チェインの REJECT よりも手前(=上位)に挿入してください。順序には意味があります。
-
-    # iptables --insert INPUT 挿入位置 --protocol tcp --destination-port 10050 --jump ACCEPT
+```
+# iptables --insert INPUT 挿入位置 --protocol tcp --destination-port 10050 --jump ACCEPT
+```
 
 必ず永続化します。
-
-    # service iptables save
+```
+# service iptables save
+```
 
 ###zabbix-agent を起動します。
 
